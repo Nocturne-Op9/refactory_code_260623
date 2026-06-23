@@ -1,0 +1,4 @@
+../Core/Src/rejector.c:48:6:Rejector_Init	8	static
+../Core/Src/rejector.c:66:6:Rejector_Start	24	static,ignoring_inline_asm
+../Core/Src/rejector.c:98:9:Rejector_IsBusy	4	static
+../Core/Src/rejector.c:103:6:Rejector_TIM1Callback	8	static

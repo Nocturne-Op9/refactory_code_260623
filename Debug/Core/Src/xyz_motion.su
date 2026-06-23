@@ -1,0 +1,15 @@
+../Core/Src/xyz_motion.c:144:6:XYZ_Init	8	static
+../Core/Src/xyz_motion.c:178:6:MoveToXYZ_mm	40	static
+../Core/Src/xyz_motion.c:200:9:XYZ_IsBusy	4	static
+../Core/Src/xyz_motion.c:205:9:XYZ_GetX_mm	4	static
+../Core/Src/xyz_motion.c:210:9:XYZ_GetY_mm	4	static
+../Core/Src/xyz_motion.c:215:9:XYZ_GetZ_mm	4	static
+../Core/Src/xyz_motion.c:220:6:XYZ_SetCurrentPosition_mm	24	static
+../Core/Src/xyz_motion.c:242:6:XYZ_TIM2Callback	16	static,ignoring_inline_asm
+../Core/Src/xyz_motion.c:452:17:XYZ_mm_to_steps	32	static
+../Core/Src/xyz_motion.c:469:13:XYZ_StartMove	40	static,ignoring_inline_asm
+../Core/Src/xyz_motion.c:550:13:XYZ_SetTimerARR	16	static
+../Core/Src/xyz_motion.c:556:17:XYZ_ScurveSmoothstep_Q16	104	static
+../Core/Src/xyz_motion.c:577:13:XYZ_RampPrepare	24	static
+../Core/Src/xyz_motion.c:617:13:XYZ_RampUpdateScurve	136	static
+../Core/Src/xyz_motion.c:704:6:MoveToXYZ_ConstSpeed_mm	40	static
